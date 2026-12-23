@@ -1,0 +1,220 @@
+﻿Path relative to src/anchorscad_models,Comparison,Proposed owner,Action,Core SHA256,Models SHA256
+basic/SquarePipe.py,Unique to Core,Core,Keep in place.,d77cc54286c997d29ec0bcfe270419177fb224b2c078bfb1297391633a774afb,
+basic/TriangularPrism.py,Unique to Core,Core,Keep in place.,8269ff80cd8064546de7f4a49bea3bce18ae2d6fd84d2a8055260c5b727e4b8c,
+basic/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+basic/angle_extrusion.py,Unique to Core,Core,Keep in place.,9ac69abd02492356200c06ca2698e7ed72b04d7157fece244bd407154ce3e374,
+basic/box_cylinder.py,Unique to Core,Core,Keep in place.,4174c8f9cc3e7a8530f0da026032ad03cb8c0b8cb1aae2a4175a911197ec6170,
+basic/box_side_bevels.py,Unique to Core,Core,Keep in place.,d8e885c86f7cf2423815bf1679438a56f4e0aafc8dd4ff9c50ed6fb338fba67d,
+basic/cone_ended_prism.py,Unique to Core,Core,Keep in place.,d6c74f3744056670024909e6244e758cae40e73e55a0f1c47c4bb941168ed8be,
+basic/connector/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+basic/connector/hdmi/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+basic/connector/hdmi/hdmi_outline.py,Unique to Core,Core,Keep in place.,f29635ff7ff1131aee8e296e89ae1c8007da35b4f8e857faf818ae87f85b648b,
+basic/extruded_sequence.py,Unique to Core,Core,Keep in place.,3a3b5fc7db9e22d610517614d5cfeaae6a7b1b11b50d1ba2c83c69df9ae4c6fe,
+basic/parallelogram_rounded.py,Unique to Core,Core,Keep in place.,9a013099507cade5fa123cebde3463a7077b27bd2218384406b1b8d1bc9d681c,
+basic/pipe.py,Unique to Core,Core,Keep in place.,c341aa1181b596a2d4b36ad3227eab0e9627d990d3e5c9630e5162815e8b8c6b,
+basic/poly_conical.py,Unique to Core,Core,Keep in place.,731ef5812240f1b2ea5f570ac695c907c66c2d790f8fddeeebcc7c9d9d6f139b,
+basic/regular_prism.py,Unique to Core,Core,Keep in place.,95bdc996fb6f598ff1a12be9e348546b5f2e0b6c2b3a991122e983270950362d,
+basic/sleeve.py,Unique to Core,Core,Keep in place.,2af4c2715a018aef75ae78fb8557523a8545b6a440aa37aa57bed6faf0412abb,
+basic/sphere_section.py,Unique to Core,Core,Keep in place.,c212c8575d2527420f89bcdf9e535b0dd6b3fc478bf5640cc74d7a0251354842,
+basic/spherical_cap.py,Unique to Core,Core,Keep in place.,da30fa9f3484cde2b7a84903c41167c23a7c672a5d40583e6a8efa306a9c27cd,
+basic/stadium.py,Unique to Core,Core,Keep in place.,c347bddfda3fb3f0536e81fb9524bf606b03e3b0244f30b20d0ab27ebefd270a,
+basic/torus.py,Unique to Core,Core,Keep in place.,af0033d2fc7702874e14589e0925a37e24a7fed62902f7f7e11a7c570683fbbe,
+basic/trapezoid_prism.py,Unique to Core,Core,Keep in place.,636c9357d5ddfa587052de4d9437107efd63bf65359f3634cd4d86006b4fc4b8,
+basic/wedge/Wedge.py,Unique to Core,Core,Keep in place.,09aa5b771abf26678d298926e9a4e73afb1d9647996a685947384c88a72d43d1,
+basic/wedge/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+belt/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+belt/circular_belt.py,Identical,Core,Keep in Core. Retire duplicate only after release.,3ceeba3eb41e65a46b64b733bf7acc86c4e05c601d92b8639093161bb108f4c3,3ceeba3eb41e65a46b64b733bf7acc86c4e05c601d92b8639093161bb108f4c3
+bendy/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+bendy/bendy.py,Identical,Core,Keep in Core. Retire duplicate only after release.,a3cd5d17561b7dc32ef8b01792afcaf1c1e20bfa6a9bca648f8ac26a50d94838,a3cd5d17561b7dc32ef8b01792afcaf1c1e20bfa6a9bca648f8ac26a50d94838
+bracket/KitchenDrawerBracket.py,Unique to Models,Models,Keep in place.,,47bbae574ca7865f6537c62152df144656f7249dd3a3e5432909857266c29e15
+bracket/PipeCrossBracket.py,Unique to Models,Models,Keep in place.,,a25c00309c18cfbcc86ab89c488d3ba7bc318fd4c21db285465bffd3ecb51e58
+bracket/RoofRackBracket.py,Unique to Models,Models,Keep in place.,,6dd723d0d66f123df4855bcbc3943919e298b1120f44255940af2ade93defd7b
+bracket/SolarPanelBracket.py,Unique to Models,Models,Keep in place.,,f0b5a90b912607b6f482e0c3a91fee065e2df84d516da03261158f42d1413d1e
+bracket/V2PipeCrossBracket.py,Unique to Models,Models,Keep in place.,,0661039adb6615d7eb1dff43564729fea55827fde354950f2dd5f9dc9063bf3f
+bracket/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+bracket/bike_light/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+bracket/bike_light/moon_shield_outline.py,Unique to Models,Models,Keep in place.,,26d1e38fb0696816e8fd3b5eb16772f451a39df18d7dac1dee978676e96b5be0
+bracket/coin_holder.py,Unique to Models,Models,Keep in place.,,8040a6668aea7ed94eab30142b4334cfac2eaa47e5fa5eb9bebaf9e814a9a011
+bracket/foot_mount.py,Unique to Models,Models,Keep in place.,,7f0d7fc12a06ba31b55ffda4608fcbb8f47c9a4b161d8a8869dd241ca9fcc9b8
+bracket/sluice.py,Unique to Models,Models,Keep in place.,,1121ce7c6448b463f9f8a441bf71b28295fdfd9fd2c4f897e1b74999770f3513
+bracket/vesa_adapter.py,Unique to Models,Models,Keep in place.,,cee18334a598fe24a366d1757acce8074a21c411026c7c80a5c496716652ebec
+cases/__init__.py,Identical,Core,Empty regular package marker. Test namespace-package resolution in both editable orders before removing from both distributions.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+cases/esp32_generic/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+cases/esp32_generic/esp32_outline.py,Unique to Models,Models,Keep in place.,,dc8e7c4463ac3eadf7e5f988128906819520a3d268c7e9789b9078f910b4ff9e
+cases/esp32_generic/esp32_wps.py,Unique to Models,Models,Keep in place.,,5ca1ffb59473275d85acfd6095009a0b4de0e850634c90a98b28482fe5b9833b
+cases/esp32_generic/exp32_assembly.py,Unique to Models,Models,Keep in place.,,492282603e2ed020354d569053bc8ca8dbdb80d0473c20d811afa7129a716f55
+cases/esp32_generic/prototype_pcb.py,Unique to Models,Models,Keep in place.,,6477b8f7e6339b416a47a71fdb66920c5298cdb9fd1051d53f906fe665e796c8
+cases/generic/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+cases/generic/generic_case.py,Identical,Core,Keep in Core. Retire duplicate only after release.,d8240edd66871a3171db7dab22208c32e6ee281f8ab999d4b14608b6baddda8a,d8240edd66871a3171db7dab22208c32e6ee281f8ab999d4b14608b6baddda8a
+cases/outline_tools.py,Models only,Core,Port the mounting-hole height correction from depth * 2 * DELTA to depth * 2 + DELTA. Verify through-cuts in Pi and ESP32 cases.,48c8317326d0d41ad9c7272e28e28a9f1eb17b342542d912f6dbb68d6f18946d,f7d279730f0d651d21ea90bfdbba98c104ba5bc1a1891741e3bf8b23cacafb7c
+cases/rpi/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+cases/rpi/rpi3.py,Core only,Core,Keep Core’s all-output module default. Models retained the older write-only setting.,c4f39f1e81aa92c3b99dae84a10f642f7b5ceb51bb57be717b61c901367c0444,8b13412fd2aedfc252cc7948f36b9bda42c2439ce170a4e8f127ed6e82cdf90c
+cases/rpi/rpi3_outline.py,Identical,Core,Keep in Core. Retire duplicate only after release.,6e2f5a20b0b0510d845b651ca2d48d401c5cd8a3528d47dbcc257d5e60a77ffb,6e2f5a20b0b0510d845b651ca2d48d401c5cd8a3528d47dbcc257d5e60a77ffb
+cases/rpi/rpi4.py,Identical,Core,Keep in Core. Retire duplicate only after release.,8d8e62d2e99c749b60ad0a953138475009cb7ef5fd2951f4aa75a5a5e1f2aafd,8d8e62d2e99c749b60ad0a953138475009cb7ef5fd2951f4aa75a5a5e1f2aafd
+cases/rpi/rpi4_outline.py,Core only,Core,Keep Core’s ModuleDefault import and all-output setting.,a49ba33c7f4168472798ea8646c680f0ca231ff29d7255360077726528e8e4c9,cd96d6e145af27def494cdf061b110232ffdaef7499b0c4bdd79f0b42a58b696
+cases/rpi/rpi5.py,Core only,Core,"Keep RaspberryPi5WithSSD, its support anchors and default, top and bottom examples. Exercise its base screw option after merging the case and screw helpers.",0869fe1c7a12cb9cd21d3e09951fdcf2c84f478908312124e8f8d65bcd1076f5,25d97fab05404165d51133768d2448526fafea4182bfcbb97451ad885de80003
+cases/rpi/rpi5_outline.py,Identical,Core,Keep in Core. Retire duplicate only after release.,469fae95b6c510e62e24ea29f6b58364d12464497d5bde3ab31b276b05a59eba,469fae95b6c510e62e24ea29f6b58364d12464497d5bde3ab31b276b05a59eba
+cases/rpi/rpi_case.py,Both changed,Core,"Bring in the optional base-mount holes, M2.5 screw node, bevel parameter and all-output default. Keep Core’s typed shell node and early fn/fa/fs declarations. Avoid duplicate fields. Verify regular and SSD cases, mounts on/off, both halves and all supports.",21a1224b1f4e44b6363fcc2267085c93693f67ac158c8b18858d5a4c04a81574,55debf1ccf214e04f3c3d3e5f7cb403d19ffece2bdc0ff12101417d072b79877
+clips/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+clips/lace_clip.py,Unique to Models,Models,Keep in place.,,a06a7704664240cb012eccb7530323f8aff07458f91ff414a58dba479fbebbf9
+components/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/board/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/board/arduino_nano.py,Identical,Core,Keep in Core. Retire duplicate only after release.,1d9b50fb0a6e9b28d1cd2b55a92156dddb1ff4338e8c95663779a03e2a2663b5,1d9b50fb0a6e9b28d1cd2b55a92156dddb1ff4338e8c95663779a03e2a2663b5
+components/board/buck_lm2596_hw411.py,Identical,Core,Keep in Core. Retire duplicate only after release.,4e82fee82e71c8457411cc9e244678aa73d3e1192f1796d968cba78832b081cc,4e82fee82e71c8457411cc9e244678aa73d3e1192f1796d968cba78832b081cc
+components/buttons/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/buttons/button_body.py,Identical,Core,Keep in Core. Retire duplicate only after release.,994c7cb7cf450e6b4f65c9128a7e9da52c1ced996e15e2ac954e88a82c1e74d1,994c7cb7cf450e6b4f65c9128a7e9da52c1ced996e15e2ac954e88a82c1e74d1
+components/buttons/button_cap.py,Identical,Core,Keep in Core. Retire duplicate only after release.,f0eb47358389db366ec7f05dc7ac2f15ec81e2d50680990370f740bd13c11170,f0eb47358389db366ec7f05dc7ac2f15ec81e2d50680990370f740bd13c11170
+components/header/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/header/header.py,Identical,Core,Keep in Core. Retire duplicate only after release.,10abc89022b4cf787779d6220cbe4dfa5fde583acf7ee1c9868c59d719a50f91,10abc89022b4cf787779d6220cbe4dfa5fde583acf7ee1c9868c59d719a50f91
+components/led/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/led/cylindical_led.py,Core only,Core,Retain Core’s explicit reversed winding. Verify LED surface normals and a valid solid.,f899706df179547ec8aff7f622390a6e75f2c44d9a470820b0558f5b05a540f2,95338e52ed26d71635dfc4744a1013ae7fff6fd56e1ddc826bb51714a1ca29f6
+components/resistor/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/resistor/square_trimpot.py,Identical,Core,Keep in Core. Retire duplicate only after release.,a31058de240f8ccf6fb71a3fc52bfbfc9d9c16d1bcd07c6cf4827746f31c6751,a31058de240f8ccf6fb71a3fc52bfbfc9d9c16d1bcd07c6cf4827746f31c6751
+components/sockets/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/sockets/dc_022_a.py,Identical,Core,Keep in Core. Retire duplicate only after release.,913d770df3ce8d79d3df9f631fa98579681ce8e3f23a82cb1456394af9dc7480,913d770df3ce8d79d3df9f631fa98579681ce8e3f23a82cb1456394af9dc7480
+components/switches/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/switches/tactile_evq.py,Identical,Core,Keep in Core. Retire duplicate only after release.,393fd6f36cce624a3ad751fc95dad552544990336530cccb009d299fad53ee9a,393fd6f36cce624a3ad751fc95dad552544990336530cccb009d299fad53ee9a
+components/switches/tactile_tl1105.py,Models only,Core,"Equivalent lead-hole anchors written two ways. Keep Core’s generated tuple. Check leads 1 and 2, end positions and scale 0.3.",4872e25caf6b4dffd39f1251f3ca23ae2b0885b16b220f64c9b690349afcea0e,55d3faa88ae225b07015a1e5c364582b4a7d34342986eb25d66e850d277b83a1
+components/switches/toggle.py,Both added,Core,Keep Core’s large rocker-switch example and preserve the Models STL output option. Recommend STL enabled by default with explicit opt-out. Check both example sizes.,40523dc0bb5b054d8ecf731eb87ed77417c5bcd02d823adb7f72a4d7bf74bdc1,7e94310228b2edc0352fd313e600f80090bc5426f2e8b5a2936a95e3e291fa25
+components/terminal_blocks/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+components/terminal_blocks/ce156f18_pd.py,Identical,Core,Keep in Core. Retire duplicate only after release.,145b6f6b5ccfdadcd4b2ae11e9f35f05fe4bff565c86aa3276fc2ff3ddc46364,145b6f6b5ccfdadcd4b2ae11e9f35f05fe4bff565c86aa3276fc2ff3ddc46364
+components/terminal_blocks/terminal_kf301.py,Identical,Core,Keep in Core. Retire duplicate only after release.,572fdc9fbddba3fff656fdb56629e40b50539285822b52ad6c9413b755c35800,572fdc9fbddba3fff656fdb56629e40b50539285822b52ad6c9413b755c35800
+covers/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+covers/bolt_cover.py,Unique to Models,Models,Keep in place.,,419952d0c176f7242408ca0ca2687a3be866f330ee6b6e69e40418613578c294
+covers/grommet/BasicGrommet.py,Unique to Models,Models,Keep in place.,,581b7133a8f637671cd1cc6524c5d284f25fc45c2162e2b3f913c927c1472a95
+covers/grommet/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+door_holder/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+door_holder/auto_door_holder.py,Unique to Models,Models,Keep in place.,,948a7c21ec68d1c0806acdfcfa8ea1196f97cb99badf4f4c8948ee9d201ec63a
+examples/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+examples/hull.py,Identical,Core,Keep in Core. Retire duplicate only after release.,b956547554659e7fb13cba46957969a3d0d472e7c20c5767e2e5f8a0f2a76137,b956547554659e7fb13cba46957969a3d0d472e7c20c5767e2e5f8a0f2a76137
+eyelet/eyelet.py,Unique to Core,Core,Keep in place.,0a499e53c2ef78c009b1b00947967483ac36923fe8a57f2b7749c306495825de,
+fan/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+fan/housing/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+fan/housing/austwood.py,Unique to Models,Models,Keep in place.,,6dc3e35117770bc132f209a3d6aa3bb5b01e5011ad28ca46df9c0f7e6fa9a29a
+fastners/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+fastners/diving_knife_holder.py,Unique to Core,Core,Keep in place.,e7b504c185babe3d5d9f5eb7ccdad74e0bd558886b585bf3ae919680c8b2a451,
+fastners/edge_bracket.py,Unique to Core,Core,Keep in place.,e25043336a68e89c95b7dfafa85d057ae8d0e6bd2f23b7d5b1cb514b28a87615,
+fastners/jam_ring.py,Unique to Core,Core,Keep in place.,c59da999881a91c6b24f1c033c76bcb309718fdde083bd7040ecd0ee70148b9f,
+fastners/snaps.py,Unique to Core,Core,Keep in place.,c4573de1d08c0e0a7f2f60546c3e1157aad5fd0f191850c92d22c4ef40132a04,
+fdm_tools/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+fdm_tools/spool_adaptor.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e8ea26b112e2a791a67461dcfcce4ae81fbd469dc49c687cc1983c0468541b38,e8ea26b112e2a791a67461dcfcce4ae81fbd469dc49c687cc1983c0468541b38
+flaps/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+flaps/hinged_flap.py,Identical,Core,Keep in Core. Retire duplicate only after release.,7ed47a7a5762ecc7269b9291f8b42232f5455f6c1b29395352013bf875707ef0,7ed47a7a5762ecc7269b9291f8b42232f5455f6c1b29395352013bf875707ef0
+geometry/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+geometry/plane_line.py,Identical,Core,Keep in Core. Retire duplicate only after release.,c6a93459dcd1fdc08284f1d1838f38dfb5c4f036df0220c47b6b13ebfd7c4ac3,c6a93459dcd1fdc08284f1d1838f38dfb5c4f036df0220c47b6b13ebfd7c4ac3
+geometry/planes.py,Identical,Core,Keep in Core. Retire duplicate only after release.,7296b262807f83e36216b455c61329ed30cad8a88e81725458242c5a6f6934d6,7296b262807f83e36216b455c61329ed30cad8a88e81725458242c5a6f6934d6
+gridfinity/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+gridfinity/simple_grid_box.py,Models only,Core,Add the ice_cubes example (3 by 7) without replacing the existing examples.,40333b76ff05b31b520667c17f282412d74b1e1d50bba4ab8e29be894741f8e7,e807c88475b5d29ac84d9ba0b9c8afd2de3ad5fe55d3695e13e45af4ca3c2e55
+grille/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+grille/case_vent/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+grille/case_vent/basic.py,Identical,Core,Keep in Core. Retire duplicate only after release.,54e53d177268e5cdb3802f4423a07603a248a3646c58126908cd1d910115d0c9,54e53d177268e5cdb3802f4423a07603a248a3646c58126908cd1d910115d0c9
+grille/round/CurlySpokes.py,Both changed,Core,Equivalent Python syntax trees. Keep Core’s existing early fn field and formatting.,97a45a2ac571745db8a22d47b07de0e5743c6b1d0c7115418c5b3a0b5b5664bf,ef382e2da8af990a89ef058a972f6ae635ac36d27e453b550bae673d3475e5b3
+grille/round/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+handles/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+handles/pull_handle.py,Unique to Models,Models,Keep in place.,,1884b0c2cf418449ec82a5a741e0c92c7e1b971ed2dd2280f1e821f2ba9f6fb7
+hinges/AxleHinge.py,Identical,Core,Keep in Core. Retire duplicate only after release.,bbe24b4198edcfeac0984b680e90605fc348d0cde4664fd86ccae73d413c547a,bbe24b4198edcfeac0984b680e90605fc348d0cde4664fd86ccae73d413c547a
+hinges/Hinge.py,Identical,Core,Keep in Core. Retire duplicate only after release.,cd847c4c0c11ba80dff154e0e7ce8074bb92cb1423591a393ce20467f83b582a,cd847c4c0c11ba80dff154e0e7ce8074bb92cb1423591a393ce20467f83b582a
+hinges/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+holder_tools/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+holder_tools/smd_hot_air_holder.py,Unique to Models,Models,Keep in place.,,fb08a8a0473a8dcac10d464ba5b2eb3a53f5e0ce08f154db4c8674873a475b31
+homewares/__init__.py,Identical,Core,Empty regular package marker. Test namespace-package resolution in both editable orders before removing from both distributions.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+homewares/banister_bracket.py,Unique to Core,Core,Keep in place.,15de86c8c5aa9622f2dcf46725952baebb5a13fbc1ca8b01742936c190b86b61,
+homewares/citrus_juicer.py,Unique to Models,Models,Keep in place.,,3fd8e778b2808447d9eadb630671f2d37eb9256dc8ce7da8e6c3a053d0b51a05
+homewares/coaster.py,Unique to Models,Models,Keep in place.,,edda8d0a6bc2679419d96a41d0c2467e2cbe36168fa2e87d1da43f6710e2a3e8
+homewares/curtain_end.py,Both changed,Core,PathBuilder defaults to reverse=False. Retain Core’s explicit winding and 128 facets by default. Add a 64-facet example to preserve the Models preview choice.,71720a9acaf48004be5ed96119cc86c813cad9afdf71eb9ac870e9cb14e6061e,ba5b9732c86e59aba30efa71def058130ec123fe9fec71ec89e5b8f6f4fa18ea
+homewares/knife_block.py,Unique to Models,Models,Keep in place.,,04899298a9cf94115f3205bd6494d2bf17934f485715870a2cc664df0bdd5375
+homewares/knife_block2.py,Unique to Models,Models,Keep in place.,,cff5847f009da2090c5a286f6805a213ac5890e5b5739947102bb8cc8ec9899b
+homewares/knife_block3.py,Unique to Models,Models,Keep in place.,,64692c426d7ad759a90acffbe64ceaf37bf8b9cb1d441dc1c6822d7b6c1a5e98
+homewares/leg_extension.py,Unique to Core,Core,Keep in place.,e7b040342b458261ac36f028fd6651d22fe734f1d140da9d8540f9072ad44016,
+jig/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+jig/hook_bar_jig.py,Unique to Models,Models,Keep in place.,,d1a4832bc9a2a1b867771e10cc640642c4332c0d3e180db1cee583c99a526261
+jig/nail_spacer.py,Unique to Models,Models,Keep in place.,,813bf9fed23085f07e5b21c4364875816678c730dc39bd10fcb4f3049bff2e44
+joins/DoveTail.py,Unique to Core,Core,Keep in place.,5b190f89a015ab62548740861ccfdb0085f2415bb2fca89712ced03059cfe778,
+joins/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+joinsx/DoveTailx.py,Unique to Models,Models,Keep in place.,,0f1a2c18474f94e0bdee127612e9a86da43188cc7147bb7b9582f05c43cd5124
+joinsx/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+joints/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+kitchenware/SaltJarLid.py,Unique to Models,Models,Keep in place.,,0da5c02fb50260e8bd8f041d9a6010ea546e8a746cb91a9e521657aa082755ae
+kitchenware/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+kitchenware/fp_fridge_wedge.py,Unique to Models,Models,Keep in place.,,c63a2da018707a4e326f2afc393a5a3627027253c829f7be75c2430af99d6fb0
+kitchenware/soda_stream_base.py,Unique to Models,Models,Keep in place.,,80d3ffdab7cc8080b2d331c9ba76e2e87ff924147690aad77b5f807d9abfd7f5
+kitchenware/text_tray.py,Unique to Models,Models,Keep in place.,,6ca2dc0b4ed93c92281725b84fdee94df9bbe7d37ad42e6aced63fb8638049f2
+led_strip/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+led_strip/led_strip_shell.py,Unique to Models,Models,Keep in place.,,91641e09c1e6adbc2c2eb293d8dd03936b23d97e1db154dfcb7c5bcc38037282
+lens_cap/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+lens_cap/lens_cap.py,Unique to Models,Models,Keep in place.,,d291533ff74aa08020b63c9ba379c5837a423243bd81d4df7425c492564d9930
+lens_cap/sensor_cap.py,Unique to Models,Models,Keep in place.,,65c83a3f0c93ea812cfdc583922388e9797436f922c01267d9e695c3eb870142
+logos/Anchor.py,Unique to Models,Models,Keep in place.,,0ae49a0bf31a098bc87de6d63491c5f9c5c5d2af542ed59ba4839e2a67030930
+logos/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+logos/tesla.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+multimaterial/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+multimaterial/mm_test1.py,Identical,Core,Keep in Core. Retire duplicate only after release.,1b5b13db65591b5dd71eeb32425562d62d302420d87308b6cea15cc7192ad31b,1b5b13db65591b5dd71eeb32425562d62d302420d87308b6cea15cc7192ad31b
+name_plate/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+name_plate/embedded_text.py,Unique to Models,Models,Keep in place.,,28d3fb40099e1abed4d8119b79ab867f358703e423a735d2584631a7183ef524
+name_plate/named_plate_simmy.py,Unique to Models,Models,Keep in place.,,cdc5a2a0cbe0f62842f2c927b1e55ed83a5cd8008e7537d6c2d0f700b01cda50
+openscad/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+openscad/reddit/Merlin1846.py,Unique to Models,Models,Keep in place.,,5b00aab74ca965c18577d814dc307c1b82367f925be32b74c365ef1340b6a2cf
+plate/__init__.py,Unique to Core,Core,Keep in place.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,
+plate/tesla_plate.py,Unique to Core,Core,Keep in place.,ccb33ce04c5091f0fdcfa3592807faa99956600052f18f1cd8de78ce0c7d7b67,
+plumbing/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+plumbing/drain_adapter.py,Unique to Models,Models,Keep in place.,,3f072937066ec1cef8a7f839a908afb2210a9c4317f084831db7ecdb00932994
+plumbing/tank_drain/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+plumbing/tank_drain/tank_drain.py,Unique to Models,Models,Keep in place.,,0e7ed6d5a264c36584b9b8904a23f6344e2f63b38b6765f9d9af4746a832566c
+quilting/Circle.py,Unique to Models,Models,Keep in place.,,8332b77b9a1f4482440c4f012a072c5f6041e0901cd9298d513822515fbdbd31
+quilting/Hexagons.py,Unique to Models,Models,Keep in place.,,a29e14396009247a5b37ebd6b4aa6021b00b73148e1839965f15fdcb636b63ca
+quilting/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+quilting/bobbins/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+quilting/bobbins/tray.py,Unique to Models,Models,Keep in place.,,61f531524df66cdd1adfa2cfe4513dc9b12878caab1d97d208819bd1e26b8cca
+quilting/circles_squares.py,Unique to Models,Models,Keep in place.,,2004f664653f1e6f102b11058a6a41f3bd347dfd75fd72e11556730b028740d1
+quilting/desden2.py,Unique to Models,Models,Keep in place.,,2bec3ef5995b848d0314d7e1b9e56644ab8bc4349011c1afd3266f1825473a08
+quilting/dresden.py,Unique to Models,Models,Keep in place.,,0eef71cd02e0f9fe5b6e8000c794d80814d65e13874ca2393f56925c49635c8d
+"quilting/going_dotty,py",Unique to Models,Models,Keep in place.,,48ef93e4842179c3a3536f6c6b5046ba9ad48fbbf096b7999aa22b44cfcd8eb0
+quilting/machne/SpoolHolder.py,Unique to Models,Models,Keep in place.,,5822357c38410815ce98c59c9c19795739e3a66c45edbcd093517d34b595e3d0
+quilting/machne/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+quilting/machne/carriage_bushing.py,Unique to Models,Models,Keep in place.,,34c3eaebc5a3994ad96f72a51f503cd2bf521d96203fe47727781a73b35935d0
+quilting/machne/wingnutcap.py,Unique to Models,Models,Keep in place.,,381552ce92c5b980fa8b317356ab05bb4a35d308e262629551af3d2d00efcce6
+quilting/patterns/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+quilting/patterns/circle.py,Unique to Models,Models,Keep in place.,,1188d43ca652be6d846639bb8cb01cb0dad6d52a2a043b62bcbc01a609fb8bbc
+quilting/patterns/concentric_eyes.py,Unique to Models,Models,Keep in place.,,07edd0052678513737ff95e450ae72cde22ea9a01c7fea2b5b6db97da3303685
+quilting/patterns/csq_renderer.py,Unique to Models,Models,Keep in place.,,a28d9e8ff59c37e0bbbc6629ed91f20da7d0b924cd95cbdc3ba4f5496e2a11b0
+quilting/patterns/lily_desden.py,Unique to Models,Models,Keep in place.,,c8527f39f40a21d76507445c2b5c42319a2855b1718f6a7001746f64f1fc8e49
+quilting/patterns/mm_export.py,Unique to Models,Models,Keep in place.,,0731fe16f988f9fb8b5ff1c176ee4c5c290a70d0c99776089e3d74d544e7f5a5
+quilting/patterns/pat_utils.py,Unique to Models,Models,Keep in place.,,dedfc416c9b75227ed505ae6d6bf9286ee5c1d956d492693aeff904809e944b6
+quilting/patterns/petals6.py,Unique to Models,Models,Keep in place.,,c7d41458601c605729f8a22b8b46512ca8b8ae319e3bf794d8a3d4f4a5110128
+quilting/patterns/point_turner.py,Unique to Models,Models,Keep in place.,,7313d564b3ce350b22eccacccd2a8f89e0dfb4e04daca6d7c61948bce04b8283
+quilting/patterns/triangle.py,Unique to Models,Models,Keep in place.,,4a8cb102bf5ba92a5c644f348269b30564847479e007218bb09d5298fc7fb3b9
+quilting/spools/flat_spool.py,Unique to Models,Models,Keep in place.,,6716cb0afbfe44396ae08e5f8df4862c68b1f57d6ce024da53b79aecd07ab2a0
+screws/CountersunkScrew.py,Models only,Core,"Port the top anchor, its example and the zero-length tap cage guard. Models forces use_polyhedrons=False. Verify the two render paths before making that override unconditional. Check full-through and tapped holes.",4332a0b3800e85cbc38e64cfd614d603ca8eaad5e630369b05c3200e59faead2,00a53075b9482fd23fdc4e957e0388517d2aadba526b012bfbc7e5b5f39a6521
+screws/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+screws/dims.py,Both changed,Core,Add M2.5 shaft and 9g-a head and shaft dimensions. Preserve 9g and all other existing entries. Test screw and sluice examples with the matching CountersunkScrew implementation.,23fd1b168381d67a8349243c98306db065deb46f528f11b6136786f9b6398c02,637b8acd76a6d591ca4dd50cce9227b0e035b9681d2e82300bd7af3067749b4a
+screws/hole_tester.py,Identical,Core,Keep in Core. Retire duplicate only after release.,646de334549bb89cf1885708e3008977a477d39f069d51fed1edf7d08770f137,646de334549bb89cf1885708e3008977a477d39f069d51fed1edf7d08770f137
+screws/holes.py,Identical,Core,Keep in Core. Retire duplicate only after release.,22c8e5e2cbee47668381fa294371c43568db04522e3b233b7d2586755e4dcab6,22c8e5e2cbee47668381fa294371c43568db04522e3b233b7d2586755e4dcab6
+screws/screw_tab.py,Identical,Core,Keep in Core. Retire duplicate only after release.,927113db3717b44e50d30d81a250db7658c7ee06be408c7e8918dfeb9193f4dc,927113db3717b44e50d30d81a250db7658c7ee06be408c7e8918dfeb9193f4dc
+screws/tnut.py,Identical,Core,Keep in Core. Retire duplicate only after release.,244cedffe91937381f5c0dd8e4093875e82ecbcc642a554998a7b1dd663fe895,244cedffe91937381f5c0dd8e4093875e82ecbcc642a554998a7b1dd663fe895
+screws/tnut_washer.py,Identical,Core,Keep in Core. Retire duplicate only after release.,a8eafdb85ad9e0a6d983767f38c777b08ff28525ed289026b3a135bc8b18f604,a8eafdb85ad9e0a6d983767f38c777b08ff28525ed289026b3a135bc8b18f604
+tags/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tags/zipper_tag.py,Unique to Models,Models,Keep in place.,,ea02cdca6810f49dd3af07f1269fdfbf3cc788d29f7fa70d2f23c7f49365d22f
+tools/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tools/battery_adapter.py,Identical,Core,Keep in Core. Retire duplicate only after release.,6301fa035cef12c3685b4f5c7c810a6982e650fe35ca795fcc712f0e08ee19f1,6301fa035cef12c3685b4f5c7c810a6982e650fe35ca795fcc712f0e08ee19f1
+tools/funnel/FilterFunnel.py,Identical,Core,Keep in Core. Retire duplicate only after release.,1462730568cfac10bb27865566a3f41f860128db61ee6361bcb99a696899ef36,1462730568cfac10bb27865566a3f41f860128db61ee6361bcb99a696899ef36
+tools/funnel/ResinFilterFunnel.py,Both changed,Core,Keep Core’s single early fn field. Models repeats it. Verify the funnel and ConePipe still construct.,2b10e81707468a1cd72b684310efd54ae2a3118870c275722e12c457ec42acbe,9196531880967708d1e728b21fc9b06a858901264bf12bbdfdb9107fda80e82f
+tools/funnel/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tools/hole_gauge.py,Identical,Core,Keep in Core. Retire duplicate only after release.,52cf654ace81f81a8ceaba3f9e8ae536ece72cb8d78f9b0729fa3d4e0a52ba72,52cf654ace81f81a8ceaba3f9e8ae536ece72cb8d78f9b0729fa3d4e0a52ba72
+tools/jigs/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tools/jigs/hole_guide.py,Identical,Core,Keep in Core. Retire duplicate only after release.,40f0dabfc9cccb8a8bfdde3b6568ed2938c48806b5ea8932d889dbc17d579770,40f0dabfc9cccb8a8bfdde3b6568ed2938c48806b5ea8932d889dbc17d579770
+toys/Dice.py,Unique to Models,Models,Keep in place.,,3a6a3fe343ca700bf0ba36b0f5c6c15bc6690cbff04c3c7053636f57d9914682
+toys/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+toys/basic_toy_box.py,Unique to Models,Models,Keep in place.,,cfb4bf72fb575c727ab76cc60fb0511bddf406fcac343ee4f17d33bef2672543
+toys/chess/__init__.py,Unique to Models,Models,Keep in place.,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+toys/chess/pawn.py,Unique to Models,Models,Keep in place.,,6314a7bd5bb2abb2d7afc26271fc07ace2eca745cbe879b67612905ce8d7193f
+toys/cracker_tubes.py,Unique to Models,Models,Keep in place.,,0cea4bfb67082d9b19bc14ab012af482595349372a02b7e0ff3dcbfb4f151556
+toys/fibre_optic_lamp_base.py,Unique to Models,Models,Keep in place.,,4f9612a647925b94e7e3543145337df9fb16299d9c5b9952b4956cf3321de6d7
+toys/fishing/mag_hook.py,Unique to Models,Models,Keep in place.,,152ec510372e6130f52ee49ecc5ffe9160d4c75cad2c26612b64e0b42df3ee91
+toys/steinmanzachary.py,Unique to Models,Models,Keep in place.,,f72f273525f6573f77fd6b9918821bf3419e538cab7b268b498efef3a9dcd94d
+toys/water_fountain_base.py,Unique to Models,Models,Keep in place.,,41a61287f1b04c7099b9c5b862901e164bce96282b8a7d59c99583773d1a4848
+tutorial/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tutorial/injected_example.py,Identical,Core,Keep in Core. Retire duplicate only after release.,2c413d48f156eb94c6b215413ec2cdb8861e8e7bd7f66bdc1bbc595161bc6869,2c413d48f156eb94c6b215413ec2cdb8861e8e7bd7f66bdc1bbc595161bc6869
+tutorial/operations.py,Identical,Core,Keep in Core. Retire duplicate only after release.,37afbff1aad07d0bbe352bef3271d6732135ceaf6baaefcc5ada91af5292efb7,37afbff1aad07d0bbe352bef3271d6732135ceaf6baaefcc5ada91af5292efb7
+vent/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+vent/fan/__init__.py,Identical,Core,Keep in Core. Retire duplicate only after release.,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+vent/fan/fan_vent.py,Models only,Core,Port the ModuleDefault import and all-output setting. Check fan vent and Pi case imports.,0905bfd872dbca855d5ab6465ef0af3bf90ab2fca17c41c5460d448dc283d1b1,358412239f344570b4614a2f821d5b0d176c3cef9d53076b7f1d5797fff6e1ea

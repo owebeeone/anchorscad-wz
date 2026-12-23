@@ -1,0 +1,147 @@
+# Machine-managed by gwz. Hand edits to gwz.conf/ are detected and refused.
+# Structural changes: `gwz repo <add|clone|create|detach|attach|sync>`.
+# Already edited? Revert it, or `gwz init --update --force` to accept this state.
+schema: gwz.workspace/v0
+workspace:
+  id: ws_default
+members:
+- id: mem_pythonopenscad
+  path: pythonopenscad
+  type: git
+  source_id: src_pythonopenscad
+  active: true
+  desired:
+    branch: master
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/pythonopenscad.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_linear
+  path: anchorscad-linear
+  type: git
+  source_id: src_anchorscad_linear
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-linear.git
+    fetch: true
+    push: true
+- id: mem_datatrees
+  path: datatrees
+  type: git
+  source_id: src_datatrees
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/datatrees.git
+    fetch: true
+    push: true
+- id: mem_xdatatrees
+  path: xdatatrees
+  type: git
+  source_id: src_xdatatrees
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/xdatatrees.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_3mf
+  path: anchorscad-3mf
+  type: git
+  source_id: src_anchorscad_3mf
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-3mf.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_test_tools
+  path: anchorscad-test-tools
+  type: git
+  source_id: src_anchorscad_test_tools
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-test-tools.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_utils
+  path: anchorscad-utils
+  type: git
+  source_id: src_anchorscad_utils
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-utils.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_core
+  path: anchorscad-core
+  type: git
+  source_id: src_anchorscad_core
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-core.git
+    fetch: true
+    push: true
+- id: mem_anchorscad
+  path: anchorscad
+  type: git
+  source_id: src_anchorscad
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_viewer
+  path: anchorscad-viewer
+  type: git
+  source_id: src_anchorscad_viewer
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-viewer.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_browser
+  path: anchorscad-browser
+  type: git
+  source_id: src_anchorscad_browser
+  active: true
+  desired:
+    branch: release
+  remotes:
+  - name: origin
+    url: git@github.com:owebeeone/anchorscad-browser.git
+    fetch: true
+    push: true
+- id: mem_anchorscad_anton_model
+  path: anchorscad-anton-model
+  type: git
+  source_id: src_anchorscad_anton_model
+  active: false
+  desired:
+    local_only: true
+  remotes: []

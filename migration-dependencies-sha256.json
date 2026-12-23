@@ -1,0 +1,100 @@
+{
+  "anchorscad-linear": {
+    "head": "f86e10256df41029a744747ce766fb57b615d605",
+    "files": {
+      ".github/workflows/publish.yml": "5a81e7bea167b38b2e55942d1f187db8c459b842c94583bb90faa9a9bb1a239e",
+      ".gitignore": "e69dba7c0de9da21cdce2d2949a6c96c5114343dee330a67641c4ce32236b4aa",
+      "LICENSE": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+      "README.md": "40cc682352a99058839b13ada13bb9c8609b2a035e18b937d36f2d28e1ed8333",
+      "pyproject.toml": "b2e9a0e3c39870f673d807280395672fdf9caa1903044b7828c87df9c6bce1fb",
+      "src/anchorscad_lib/linear/__init__.py": "562c7612008bc6c7ef0c538904daf0f024a60da09d7c217ab4b7b86036c6005c",
+      "src/anchorscad_lib/linear/linear.py": "0d411669c685987f76671e5b0af87a7b67dc61850b877077e4c2b9610787f010",
+      "tests/linear_test.py": "d176f706a99d04aa8c60c43a3a97f145c744047ef2de5e58dcae8e6b3ffbc431",
+      ".gitattributes": "6b8cae7aceb83880f0a31562615d08e93a984f18b5b181226ac8b89f9d1b5da5"
+    },
+    "untracked": [
+      ".gitattributes"
+    ]
+  },
+  "datatrees": {
+    "head": "dadd9934a4e5d45c791b57754287c2d7821f75b2",
+    "files": {
+      ".gitattributes": "6b8cae7aceb83880f0a31562615d08e93a984f18b5b181226ac8b89f9d1b5da5",
+      ".github/workflows/publish.yml": "88d3deb6ad29f0d7955ad6e13f163fd2bfeeb9f91f7646cabe201571d80eac0a",
+      ".gitignore": "e69dba7c0de9da21cdce2d2949a6c96c5114343dee330a67641c4ce32236b4aa",
+      "LICENSE": "592987e8510228d546540b84a22444bde98e48d03078d3b2eefcd889bec5ce8c",
+      "README.md": "2493c4a3cf61efa53e54c5a991dbfa4998b06d3926057d304376cbee2b006455",
+      "pyproject.toml": "846a729b53ed857c8557ca49aff4c301fde6faff241485e3588fcec47edde50a",
+      "pytest.ini": "338c6eae60f710bb4be5dc35dab95badd9bef93b5c9dc3a2a776792356dc65f2",
+      "requirements-dev.txt": "5bb1322520154b7d0d1ad4847c33bf08b5161f61d50ecde7bd06df22bc46d107",
+      "requirements.txt": "5ec093cc4bcbaeb6b3b01e246b2a061f07b9bc997d15529414a3cd32cea19e47",
+      "setup.py": "1bbb4d4be794c5baa9fc13cd4a36d02fbaec3777dd8589359420667b3a66a12e",
+      "src/datatrees/__init__.py": "9b0a71cbd15cf48d6ba06fe4f24381850317b5db4175cdcd1fa3f7c77dad0a5f",
+      "src/datatrees/datatrees.py": "ec6b3b2e6067f371f30e5fdf43ffb9e25c78f64fb7d6ac59826eff4aae063fc7",
+      "tests/__init__.py": "854dbd74f198adc3e0e2e8af65bbfbc769a320dbf041e97701050f17f9753953",
+      "tests/datatree_examples.py": "6de86d5b1422032bd6d16b7ffb8a27a5dfde470b3bcf4e2348a4a45e497d240c",
+      "tests/test_2_datatrees.py": "7d30992a42bdaf9bb5b1c5abbdbbd5d33e9c96306e7282864d5bf30d9c6d4943",
+      "tests/test_datatrees.py": "d37cc8f10ec347a9fa84ba5ea9df6e8ed530abbf186e06eabfc330c09e078b18",
+      "tests/test_type_checking.py": "491fc749906e26167251c3b35db5e4138056d44503bb8fa35d15349c1cbf0f9d",
+      "f_brkn.py": "54f99781ae6348480cda61c58680072cd48159adc8528a07e9c99bbca81e28c8",
+      "f_wrkn.py": "811120476ab7a2694d54d96876c0d0760ee142b03854dca69427146d5eaf9da0",
+      "mypy.ini": "ac56a1313530a7c7a6b617272a139a849393e831b03d5eb88e9ffa97abfcd57b",
+      "src/datatrees/lazy_type.py": "51977d867cd806d5a25538e39f4d196cfacb4fb34ef61ecc181dbaf78b3b9901",
+      "src/datatrees/plugins/__init__.py": "68c1b94deec98da7b4fa95d044576885e4694ef6c82765f756d5944fbad40665",
+      "src/datatrees/plugins/pyright_plugin.py": "1f711403f296b3b6711670462f5ec91759fdb5f6d43a18298caa4a40bd5653c6",
+      "src/datatrees/sortedcollections.pyi": "dace6b6740b08dcbd3a2a081b69694047d4d086d4a0cac0956690ddc6d103679",
+      "tests/gemini_test.py": "cbbc14ca07f8aeaddcba6f2ddbc929f7bf2e2a862cd4041d0e0bb5e7227e7c1b",
+      "tests/notest_lazy_type.py": "6361b807a216272af77827e387312e1d978c0b6d1febc77dec757b92264b22d8",
+      "tests/prompt_test.py": "bccf721a076dcb9cc1c05527f846541e587e3c3c9a3dab527fa2b1ebdeefd68c",
+      "tests/test_dataclass_inheritance.py": "84812f3c0c228537658f11bd1173584dad04b9e93f819dc7ebe7f2532e87fd38",
+      "tests/test_datatrees_inheritance.py": "e8e37bca2c0a68c3fa1c420afd0aa8b99c70ef2d6111ef74e51bf4c3a4537650",
+      "tests/test_initvar.py": "7ebc78f6e8a3b70458fd38b4a065a201045942da3342a2d63598728dbed03034",
+      "tests/xxx.py": "ef616022c0388c280f489bdc28eae87af9b54e990d673106058b36ed259fb6bb"
+    },
+    "untracked": [
+      "f_brkn.py",
+      "f_wrkn.py",
+      "mypy.ini",
+      "src/datatrees/lazy_type.py",
+      "src/datatrees/plugins/__init__.py",
+      "src/datatrees/plugins/pyright_plugin.py",
+      "src/datatrees/sortedcollections.pyi",
+      "tests/gemini_test.py",
+      "tests/notest_lazy_type.py",
+      "tests/prompt_test.py",
+      "tests/test_dataclass_inheritance.py",
+      "tests/test_datatrees_inheritance.py",
+      "tests/test_initvar.py",
+      "tests/xxx.py"
+    ]
+  },
+  "xdatatrees": {
+    "head": "429cfbebdb70117c6455e1ade9462ffe973f6249",
+    "files": {
+      ".github/workflows/publish.yml": "88d3deb6ad29f0d7955ad6e13f163fd2bfeeb9f91f7646cabe201571d80eac0a",
+      ".gitignore": "e69dba7c0de9da21cdce2d2949a6c96c5114343dee330a67641c4ce32236b4aa",
+      "DOCUMENTATION.md": "3122961e4267f2dfe190ab867a951428a637c85ddc4f55949517ac05c53e383f",
+      "LICENSE": "592987e8510228d546540b84a22444bde98e48d03078d3b2eefcd889bec5ce8c",
+      "README.md": "b60ed3fcfb417bbf4c94e2349eb549ce971fe2ed84d4b2a0eb2f48e94a7b63fc",
+      "pyproject.toml": "c77f22aad3ef09d59b3b9461a9b8d72e97eb80b950168aa4972da31eb5c3a141",
+      "pytest.ini": "b5f3ceb84d3783d320796d0efe4793cdf49981455b8f8cff706571028c857cef",
+      "requirements-dev.txt": "ffba28ec8105458127b4a1b1a75df8763ea50657b42f2ea86b05a4f5980c7a33",
+      "requirements.txt": "345aac9092e7c03be3f8ce033cae7ce1ca74c059f7fb9f37fbc41e880dbd13e2",
+      "setup.py": "609aadefa1e5eaa2866d0d050c5a024c9449239bbfb2ebf68ff4f017fa41f821",
+      "src/xdatatrees/__init__.py": "95d706a39f6b10825bbef9bc35f43d2e79b6bf729222dbb55318954f68b7df8f",
+      "src/xdatatrees/xdatatrees.py": "c67c3d95e08613d2c1db7cdd38053c5bf54f966cc0e17a378b6b8028d7c62be2",
+      "tests/__init__.py": "854dbd74f198adc3e0e2e8af65bbfbc769a320dbf041e97701050f17f9753953",
+      "tests/doc_test.py": "e15c891a35021cda7b07c473298055622dd382ff148a1df3c9b7eb9d37e13451",
+      "tests/readme_test.py": "05feaec34931b5d6ede31ab1170cbe2b27c62e0638a9bd3382495f99e039d1c6",
+      "tests/xdatatree_test.py": "8126a2cf25b13f57ca2bf59d29df12b80e90969fdd1a3e2c56ab6b3577bf0fcd",
+      ".gitattributes": "6b8cae7aceb83880f0a31562615d08e93a984f18b5b181226ac8b89f9d1b5da5",
+      "tests/get_type_hints_test.py": "d739882c98e64fa67b42cc5098f4f52a439669bda4bb48b45ae60df818829e07",
+      "tests/gth_module.py": "d0f339fad2a45d01e0819f26db37311c6cd25589771a25fddc8bffa980fcff9f"
+    },
+    "untracked": [
+      ".gitattributes",
+      "tests/get_type_hints_test.py",
+      "tests/gth_module.py"
+    ]
+  }
+}

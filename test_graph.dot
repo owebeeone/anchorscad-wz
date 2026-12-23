@@ -1,0 +1,11 @@
+digraph D {
+	graph [rankdir=LR]
+	a_1 [label=a href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	b_2 [label=b href="javascript:s=&quot;\(&#x27;b&#x27;,\)\nNone&quot;; console.log(s); alert(s);"]
+	c_3 [label=c href="javascript:s=&quot;\(&#x27;c&#x27;,\)\nNone&quot;; console.log(s); alert(s);"]
+	d_4 [label=d href="javascript:s=&quot;\(&#x27;c&#x27;,\ &#x27;d&#x27;\)\nNone&quot;; console.log(s); alert(s);"]
+	a_1 -> b_2
+	a_1 -> c_3
+	b_2 -> d_4
+	c_3 -> d_4
+}
