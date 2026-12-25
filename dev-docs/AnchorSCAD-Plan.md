@@ -87,6 +87,15 @@ an authoring workspace. Extend those rather than starting a new specification.
 - [ ] Show build errors at the relevant source line.
 - [ ] Keep each tool a separate plugin. Viewing a file should stay simple.
 
+## 5. Small desktop viewer improvements
+
+Self-contained items that can be done at any time.
+
+- [ ] Fling to spin. When the mouse is released while rotating a model, it keeps
+      spinning and slows to a stop. Clicking stops it.
+- [ ] Open a PyRolyze TTY terminal with its working directory set to the folder
+      containing the current model's source file.
+
 ## Suggested order
 
 A starting point for discussion.
