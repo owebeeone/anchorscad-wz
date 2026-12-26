@@ -6,7 +6,7 @@ members:
     path: anchorscad
     source_id: src_anchorscad
     source_kind: git
-    commit: 1c531db0e15f06d0420dc61efc06fd16a2c10e7c
+    commit: 8be4ad163cb01f12dbd2ba87a295197f658de0cb
     branch: main
     detached: false
     dirty: false
