@@ -145,3 +145,23 @@ members:
   desired:
     local_only: true
   remotes: []
+- id: mem_pythonopenscad_svg
+  path: pythonopenscad-svg
+  type: git
+  source_id: src_pythonopenscad_svg
+  active: false
+  desired:
+    local_only: true
+  remotes: []
+- id: mem_pythonopenscad_path
+  path: pythonopenscad-path
+  type: git
+  source_id: src_pythonopenscad_path
+  active: true
+  desired:
+    branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/pythonopenscad-path.git
+    fetch: true
+    push: true

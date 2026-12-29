@@ -87,8 +87,17 @@ members:
     path: pythonopenscad
     source_id: src_pythonopenscad
     source_kind: git
-    commit: 99290ca4abba2b9b4eadae97376606a2e0933087
+    commit: 5c15abad63194f86c32c9a2b7929b8be2edd864d
     branch: master
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pythonopenscad_path:
+    path: pythonopenscad-path
+    source_id: src_pythonopenscad_path
+    source_kind: git
+    commit: d5d00ad29203d69d897a9ed9567c3977f8f12495
+    branch: main
     detached: false
     dirty: false
     materialized: true
