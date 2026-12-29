@@ -92,6 +92,15 @@ members:
     detached: false
     dirty: false
     materialized: true
+  mem_pythonopenscad_lofter:
+    path: pythonopenscad-lofter
+    source_id: src_pythonopenscad_lofter
+    source_kind: git
+    commit: dc1728770840de9e48e224be06693f0c89d9ece4
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
   mem_pythonopenscad_path:
     path: pythonopenscad-path
     source_id: src_pythonopenscad_path

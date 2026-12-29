@@ -165,3 +165,11 @@ members:
     url: https://github.com/owebeeone/pythonopenscad-path.git
     fetch: true
     push: true
+- id: mem_pythonopenscad_lofter
+  path: pythonopenscad-lofter
+  type: git
+  source_id: src_pythonopenscad_lofter
+  active: true
+  desired:
+    local_only: true
+  remotes: []
