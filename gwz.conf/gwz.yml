@@ -171,5 +171,9 @@ members:
   source_id: src_pythonopenscad_lofter
   active: true
   desired:
-    local_only: true
-  remotes: []
+    branch: main
+  remotes:
+  - name: origin
+    url: https://github.com/owebeeone/pythonopenscad-lofter.git
+    fetch: true
+    push: true
