@@ -87,7 +87,7 @@ members:
     path: pythonopenscad
     source_id: src_pythonopenscad
     source_kind: git
-    commit: d5a37e3069a138d7e28364df8a4732ba128a7000
+    commit: db72a25fdba82ce3009ae74ae11a7601025e9fca
     branch: master
     detached: false
     dirty: false
