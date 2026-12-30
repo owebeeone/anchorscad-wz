@@ -1,0 +1,147 @@
+schema: gwz.marker/v0
+gwz_commit_id: 01a2c6e8-f8aa-727b-8d2c-7bd9dd3825ef
+workspace_id: ws_default
+origin_url_hash: sha256:6f801e4e50613507560697c62c6b8bc34f377824cb55efd251a4d3c78c6d187a
+created_at: unix-ms:1798633486632
+created_by:
+  actor_id: unknown
+root:
+  path: .
+  before_commit: 18770f88b6ec6a31d2caaf49b114d2b79dca1ed4
+  branch: main
+selected_targets:
+- '@root'
+- mem_pythonopenscad
+- mem_anchorscad_linear
+- mem_datatrees
+- mem_xdatatrees
+- mem_anchorscad_3mf
+- mem_anchorscad_test_tools
+- mem_anchorscad_utils
+- mem_anchorscad_core
+- mem_anchorscad
+- mem_anchorscad_viewer
+- mem_anchorscad_browser
+- mem_pythonopenscad_path
+- mem_pythonopenscad_lofter
+committed_targets:
+- mem_pythonopenscad
+- '@root'
+members:
+  mem_anchorscad:
+    path: anchorscad
+    source_id: src_anchorscad
+    source_kind: git
+    commit: 7d781c1548f4ba76aabd2dfcfcf34172c22409a3
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_3mf:
+    path: anchorscad-3mf
+    source_id: src_anchorscad_3mf
+    source_kind: git
+    commit: c6d31357b60ceb6a946bcf499f0437b8634c6a13
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_browser:
+    path: anchorscad-browser
+    source_id: src_anchorscad_browser
+    source_kind: git
+    commit: c779faac86f733a1dde8c1c4779c1bafbad0aa91
+    branch: release
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_core:
+    path: anchorscad-core
+    source_id: src_anchorscad_core
+    source_kind: git
+    commit: a6eb17e6eb0ddf9e5b32da6bbb739e7dc2f975ca
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_linear:
+    path: anchorscad-linear
+    source_id: src_anchorscad_linear
+    source_kind: git
+    commit: 844be1571911879afe284b357392016255457e17
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_test_tools:
+    path: anchorscad-test-tools
+    source_id: src_anchorscad_test_tools
+    source_kind: git
+    commit: 2402a5ffe9291fd88f99c593b36e154aa27b3df1
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_utils:
+    path: anchorscad-utils
+    source_id: src_anchorscad_utils
+    source_kind: git
+    commit: c2448b64254a64084238838df447fa5325c5292c
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_anchorscad_viewer:
+    path: anchorscad-viewer
+    source_id: src_anchorscad_viewer
+    source_kind: git
+    commit: 690db63aeed77d38b25fe30080f0758c65182e00
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_datatrees:
+    path: datatrees
+    source_id: src_datatrees
+    source_kind: git
+    commit: 3381a79598cdd02a7c50318903e64d745e98e533
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pythonopenscad:
+    path: pythonopenscad
+    source_id: src_pythonopenscad
+    source_kind: git
+    commit: 8bfdee4b55cbf730667b172f82ff37ede7a4130e
+    branch: master
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pythonopenscad_lofter:
+    path: pythonopenscad-lofter
+    source_id: src_pythonopenscad_lofter
+    source_kind: git
+    commit: ebeb95eb03995e474eccd7bf78510a87d27b7aa0
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_pythonopenscad_path:
+    path: pythonopenscad-path
+    source_id: src_pythonopenscad_path
+    source_kind: git
+    commit: 60fb5e34bea5f60258df861977d6c0877947aa7a
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
+  mem_xdatatrees:
+    path: xdatatrees
+    source_id: src_xdatatrees
+    source_kind: git
+    commit: d2adfefd45e0e40dbba5ad1ab8ee6388d0214af7
+    branch: main
+    detached: false
+    dirty: false
+    materialized: true
