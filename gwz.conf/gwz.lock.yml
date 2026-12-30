@@ -6,7 +6,7 @@ members:
     path: anchorscad
     source_id: src_anchorscad
     source_kind: git
-    commit: 8be4ad163cb01f12dbd2ba87a295197f658de0cb
+    commit: 7d781c1548f4ba76aabd2dfcfcf34172c22409a3
     branch: main
     detached: false
     dirty: false
@@ -33,7 +33,7 @@ members:
     path: anchorscad-core
     source_id: src_anchorscad_core
     source_kind: git
-    commit: 01c1e6df1cc72f8bfbe5e8848515e2b881c3e466
+    commit: ce57e0012b20f8c5daca7fc87ac1c20d732be759
     branch: main
     detached: false
     dirty: false
@@ -42,7 +42,7 @@ members:
     path: anchorscad-linear
     source_id: src_anchorscad_linear
     source_kind: git
-    commit: 67f4e7cc89b6e2712c4ccd7da674d7994bb44dfd
+    commit: 844be1571911879afe284b357392016255457e17
     branch: main
     detached: false
     dirty: false
@@ -87,7 +87,7 @@ members:
     path: pythonopenscad
     source_id: src_pythonopenscad
     source_kind: git
-    commit: 5c15abad63194f86c32c9a2b7929b8be2edd864d
+    commit: fd6365d2c444a6864354c120161ddb1c59a92cc9
     branch: master
     detached: false
     dirty: false
@@ -105,7 +105,7 @@ members:
     path: pythonopenscad-path
     source_id: src_pythonopenscad_path
     source_kind: git
-    commit: d5d00ad29203d69d897a9ed9567c3977f8f12495
+    commit: 3462c078b74643f6704788175b9e87f25e65fd99
     branch: main
     detached: false
     dirty: false
