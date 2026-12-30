@@ -1,3 +1,19 @@
+# Direct Linear distances
+
+**Accepted at isolated snapshot 91d7278f0be2d289cd137318a0afc2ca05d6249d for point and signed plane distances only.** [Code](LinearDistance-ReviewCode-1.md) and [State](LinearDistance-ReviewState-1.md) both reported GO after one correction round. No open blockers. [Evidence](LinearDistance-Evidence.md). Live edits uncommitted. No release.
+
+# Direct Linear intersections
+
+Status **accepted at isolated snapshot e9b21c95e88e688e0ee49c15e5ffd9ce1091cc74 after [Code](LinearIntersection-ReviewCode-1.md) and [State](LinearIntersection-ReviewState-1.md) reported GO. This accepts the two intersection functions only.** Dual gate, one correction round. Both reviewers found the same cancellation root and verified closure. No remaining blockers in scope. [Evidence](LinearIntersection-Evidence.md). Live changes uncommitted. No release.
+
+# Linear four-fix checkpoint
+
+Status **accepted at isolated snapshot 4aae10a61429e42220c20e5269c0c7e20aebdecf after [Code](Linear011-ReviewCode-3.md) and [State](Linear011-ReviewState-3.md) reported GO. This accepts the four authorized fixes only.** Two correction rounds plus one nonarchitectural residual pass. [Evidence and limits](Linear011-Correction-Evidence.md). Live changes uncommitted. Remaining baseline issues are separate.
+
+# Linear 0.1.1 dependency assessment
+
+Dual baseline review of f86e10256df41029a744747ce766fb57b615d605 and the locked wheel. **NO-GO for general geometry acceptance**. No failure in tested Python OpenSCAD and Path integration. Twelve P2 reports with two overlaps plus two independent owner findings. Zero remediation rounds. [Decision and regression plan](Linear011-RemPlan-1.md). Review only, no release or live code changes.
+
 # AnchorSCAD Core extrusion checkpoint
 
 Status: **accepted at 510fe4485fea254af2a48d9df986d0b3cfa2b686 after CoreExtrusion-ReviewCode-2.md and CoreExtrusion-ReviewState-2.md reported GO. This accepts Core extrusion and regression coverage only.**

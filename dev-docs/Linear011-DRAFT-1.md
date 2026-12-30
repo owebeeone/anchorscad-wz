@@ -1,0 +1,2 @@
+# Linear correction scope
+After the dependency review the operator requested tests demonstrating and fixing the four discussed issues. Scope is opposite vector alignment (Code P2-3, State P2-2), descaling rotated frames (Code P2-2, State P2-1), affine plane distance and angle dictionary keys (Evidence). Test the counterexamples in the merged plan. Linear implementation and regression tests only. Everything else from the review is still open against 0.1.1, outside the four-fix verdict. No dependency changes or release. Original workspace rules and Linear AGENTS.md apply.
