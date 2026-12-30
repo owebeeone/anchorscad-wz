@@ -96,7 +96,7 @@ members:
     path: pythonopenscad-lofter
     source_id: src_pythonopenscad_lofter
     source_kind: git
-    commit: 1cb35a1a7866840c3786fdc4f67a3cbfcb278eee
+    commit: ebeb95eb03995e474eccd7bf78510a87d27b7aa0
     branch: main
     detached: false
     dirty: false
