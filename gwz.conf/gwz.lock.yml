@@ -15,7 +15,7 @@ members:
     path: anchorscad-3mf
     source_id: src_anchorscad_3mf
     source_kind: git
-    commit: 840edd35b47e1614496656f3fcb6f6e97beb4a7f
+    commit: 12dbb80426eede742ab910f3144452f348ccec7a
     branch: main
     detached: false
     dirty: false
@@ -87,7 +87,7 @@ members:
     path: pythonopenscad
     source_id: src_pythonopenscad
     source_kind: git
-    commit: 073cea7a753a83000e7256b57a8e17d036da6537
+    commit: 6944a90fd3d671220b74b0f4b6c3fe38dc0c34d8
     branch: master
     detached: false
     dirty: false
