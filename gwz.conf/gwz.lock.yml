@@ -24,7 +24,7 @@ members:
     path: anchorscad-browser
     source_id: src_anchorscad_browser
     source_kind: git
-    commit: 27e43f85bdf92d78b27b3c356b76dd7b87e44c3e
+    commit: 5dc6598d7f75b0115f816d41a550c38b70f3e448
     branch: main
     detached: false
     dirty: false
