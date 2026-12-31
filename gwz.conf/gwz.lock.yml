@@ -69,7 +69,7 @@ members:
     path: anchorscad-viewer
     source_id: src_anchorscad_viewer
     source_kind: git
-    commit: 96762add99a537811cc6b959826da4a4273652cc
+    commit: 133038c592970cf7cb4a47022d03063e6baeaafb
     branch: main
     detached: false
     dirty: false
